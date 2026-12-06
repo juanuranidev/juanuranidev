@@ -1,29 +1,9 @@
-### Hello 👋🏻
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg"><img alt="Juan Urani. Software engineer." src="assets/hero-light.svg" width="100%"></picture>
 
-Hey! I'm Juan Urani A product engineer and sometimes a content creator, currently building my own version of the digital world with a passion for software architecture. In my profile you will find different projects, from applications to practice software architecture to applications that solve real life problems and bring value. All projects are publicly built from scratch, from planning, design and development, using different design and architecture patterns. 
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/about-dark.svg"><img alt="About me. I like software that changes people's lives: plain, correct and always there when it matters. By day I work at Santander Tecnología on the systems behind investment funds. At night I build my own version of the digital world, one product at a time, with products that make daily life better and more efficient." src="assets/about-light.svg" width="100%"></picture>
 
-- 🛠️ Currently building Monetro.
-- 👷🏻‍♂️ Working at [Santander](https://www.linkedin.com/company/santandertec/posts/?feedView=all/) as a software engineer.
-- 📫 You can reach me on [LinkedIn](https://www.linkedin.com/in/juanurani/).
-- 💼 I'm Available for freelance projects. ¿Have an idea? Let's discuss, send me a message.
+<a href="https://github.com/SantanderAI"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/work-dark.svg"><img alt="Currently working at Santander Tecnología as a Software Engineer. Key role in the integration between Santander and YPF's digital wallet." src="assets/work-light.svg" width="100%"></picture></a>
 
-Welcome to my world. #BUILDINPUBLIC
+<a href="https://github.com/juanuranidev/monetro"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/monetro-dark.svg"><img alt="Projects. Monetro: open source personal finance app. MIT license, two bank imports, ARS and USD, self-hosted with Docker, template-based mail parsing." src="assets/monetro-light.svg" width="100%"></picture></a>
 
-### 🛠️ Favorite languages and tools
-
-![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white)
-![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)
-![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white)
-![NestJS](https://img.shields.io/badge/nestjs-%23E0234E.svg?style=for-the-badge&logo=nestjs&logoColor=white)
-![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white)
-![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white)
-![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
-![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white)
-
----
-
-### 📊 Stats
-![Juan's GitHub stats](https://github-readme-stats.vercel.app/api?username=juanuranidev&show_icons=true&theme=dark&hide_border=true&hide_rank=true)
-![Juan's GitHub Stats](https://github-readme-streak-stats.herokuapp.com/?user=juanuranidev&theme=dark&hide_border=true)
-
----
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg"><img alt="Stack. TypeScript, React, Vite, Tailwind, NestJS, Drizzle, PostgreSQL, Docker and Git. Modular monolith with hexagonal architecture." src="assets/stack-light.svg" width="100%"></picture>
